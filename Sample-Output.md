@@ -1,10 +1,10 @@
 * Setup Game
 
-<-- Start request -->
+`<-- Start request -->
 
 {"type":"REQUEST_PLAYER_NAME"}
 
-<-- End request -->
+<-- End request -->`
 
 
 <-- Start receive -->
