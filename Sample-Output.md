@@ -1,4 +1,3 @@
-# * Setup Game
 Request: from Server to Client
 
 Receive: from Client to Server
