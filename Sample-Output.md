@@ -3,12 +3,11 @@ Request: from Server to Client
 
 Receive: from Client to Server
 
-### From Server to Client
-`<-- Start request -->
+<-- Start request -->
 
 {"type":"REQUEST_PLAYER_NAME"}
 
-<-- End request -->`
+<-- End request -->
 
 
 <-- Start receive -->
