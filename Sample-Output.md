@@ -27,7 +27,9 @@ Note: `data` is a List of available Sessions
 
 
 <-- Start receive -->
+
 {"type":"CHOOSE_SESSION","data":{"sessionChoice":"CREATE_NEW","sessionName":"Session 1"}}
+
 <-- End receive -->
 
 Note: sessionChoice can be: `undefined`, "CREATE_NEW", "AUTO_JOIN" or "JOIN_EXISTING"
@@ -53,18 +55,23 @@ Note: sessionChoice can be: `undefined`, "CREATE_NEW", "AUTO_JOIN" or "JOIN_EXIS
 `{"type":"REQUEST_CARD","data":[]}`
 
 <-- End request -->
+
 <-- Start receive -->
+
 `{"type":"CHOOSE_CARD","data":{"number":13,"color":"spades"}}`
+
 <-- End receive -->
 
 <-- Start Broadcast -->
+
  <-- Start Send --> 
+
 `{"type":"PLAYED_CARDS","data":[{"number":13,"color":"spades"}]}`
+
  <-- End Send -->
+
  <-- Start Send --> 
-`{"type":"PLAYED_CARDS","data":[{"number":13,"color":"spades"}]}`
- <-- End Send -->
- <-- Start Send --> 
+
 `{"type":"PLAYED_CARDS","data":[{"number":13,"color":"spades"}]}`
  <-- End Send -->
 
@@ -73,14 +80,25 @@ Note: sessionChoice can be: `undefined`, "CREATE_NEW", "AUTO_JOIN" or "JOIN_EXIS
 `{"type":"PLAYED_CARDS","data":[{"number":13,"color":"spades"}]}`
 
  <-- End Send -->
+
+ <-- Start Send --> 
+
+`{"type":"PLAYED_CARDS","data":[{"number":13,"color":"spades"}]}`
+
+ <-- End Send -->
+
 <-- End broadcast -->
 
 <-- Start request -->
+
 `{"type":"REQUEST_CARD","data":[{"number":13,"color":"spades"}]}`
+
 <-- End request -->
 
 <-- Start receive -->
+
 `{"type":"CHOOSE_CARD","data":{"number":9,"color":"spades"}}`
+
 <-- End receive -->
 
 
@@ -101,30 +119,56 @@ Note: sessionChoice can be: `undefined`, "CREATE_NEW", "AUTO_JOIN" or "JOIN_EXIS
 
 
 <-- Start Broadcast -->
+
  <-- Start Send --> 
+
 {"type":"BROADCAST_GAME_FINISHED","data":[{"name":"Team 2","points":2178,"currentRoundPoints":2128},{"name":"Team 2","points":2178,"currentRoundPoints":2128}]}
+
  <-- End Send -->
+
  <-- Start Send --> 
+
 {"type":"BROADCAST_GAME_FINISHED","data":[{"name":"Team 2","points":2178,"currentRoundPoints":2128},{"name":"Team 2","points":2178,"currentRoundPoints":2128}]}
+
  <-- End Send -->
+
  <-- Start Send --> 
+
 {"type":"BROADCAST_GAME_FINISHED","data":[{"name":"Team 2","points":2178,"currentRoundPoints":2128},{"name":"Team 2","points":2178,"currentRoundPoints":2128}]}
+
  <-- End Send -->
+
  <-- Start Send --> 
+
 {"type":"BROADCAST_GAME_FINISHED","data":[{"name":"Team 2","points":2178,"currentRoundPoints":2128},{"name":"Team 2","points":2178,"currentRoundPoints":2128}]}
+
  <-- End Send -->
+
 <-- End broadcast -->
+
 <-- Start Broadcast -->
+
+ <-- Start Send --> 
+
+{"type":"BROADCAST_WINNER_TEAM","data":{"name":"Team 1","points":2532,"currentRoundPoints":2432}}
+
+ <-- End Send -->
+
+ <-- Start Send --> 
+
+{"type":"BROADCAST_WINNER_TEAM","data":{"name":"Team 1","points":2532,"currentRoundPoints":2432}}
+
+ <-- End Send -->
+
  <-- Start Send --> 
 {"type":"BROADCAST_WINNER_TEAM","data":{"name":"Team 1","points":2532,"currentRoundPoints":2432}}
+
  <-- End Send -->
+
  <-- Start Send --> 
+
 {"type":"BROADCAST_WINNER_TEAM","data":{"name":"Team 1","points":2532,"currentRoundPoints":2432}}
+
  <-- End Send -->
- <-- Start Send --> 
-{"type":"BROADCAST_WINNER_TEAM","data":{"name":"Team 1","points":2532,"currentRoundPoints":2432}}
- <-- End Send -->
- <-- Start Send --> 
-{"type":"BROADCAST_WINNER_TEAM","data":{"name":"Team 1","points":2532,"currentRoundPoints":2432}}
- <-- End Send -->
+
 <-- End broadcast -->
