@@ -1,15 +1,26 @@
 * Setup Game
 
-`{"type":"REQUEST_PLAYER_NAME"}`
-
-`{"type":"CHOOSE_PLAYER_NAME","data":"Client 1"}`
-
-`{"type":"REQUEST_SESSION_CHOICE","data":[]}`
+<-- Start request -->
+{"type":"REQUEST_PLAYER_NAME"}
+<-- End request -->
 
 
-`{"type":"CHOOSE_SESSION","data":{"sessionChoice":"CREATE_NEW","sessionName":"Session 1"}}`
+<-- Start receive -->
+{"type":"CHOOSE_PLAYER_NAME","data":"Client 1"}
+<-- End receive -->
+
+
+<-- Start request -->
+{"type":"REQUEST_SESSION_CHOICE","data":[]}
+<-- End request -->
+
+
+<-- Start receive -->
+{"type":"CHOOSE_SESSION","data":{"sessionChoice":"CREATE_NEW","sessionName":"Session 1"}}
+<-- End receive -->
 
 Note: sessionChoice can be: `undefined`, "CREATE_NEW", "AUTO_JOIN" or "JOIN_EXISTING"
+
 
 * Start Game Cycle
 
