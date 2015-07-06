@@ -1,7 +1,9 @@
 * Setup Game
 
 <-- Start request -->
+
 {"type":"REQUEST_PLAYER_NAME"}
+
 <-- End request -->
 
 
