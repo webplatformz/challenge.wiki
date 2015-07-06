@@ -11,7 +11,9 @@ Receive: from Client to Server
 
 
 <-- Start receive -->
+
 {"type":"CHOOSE_PLAYER_NAME","data":"Client 1"}
+
 <-- End receive -->
 
 
