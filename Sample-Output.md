@@ -18,8 +18,12 @@ Receive: from Client to Server
 
 
 <-- Start request -->
+
 {"type":"REQUEST_SESSION_CHOICE","data":[]}
+
 <-- End request -->
+
+Note: `data` is a List of available Sessions
 
 
 <-- Start receive -->
@@ -31,7 +35,11 @@ Note: sessionChoice can be: `undefined`, "CREATE_NEW", "AUTO_JOIN" or "JOIN_EXIS
 
 * Start Game Cycle
 
-`{"type":"DEAL_CARDS","data":[{"number":13,"color":"spades"},{"number":9,"color":"diamonds"},{"number":12,"color":"hearts"},{"number":11,"color":"hearts"},{"number":10,"color":"hearts"},{"number":8,"color":"clubs"},{"number":11,"color":"spades"},{"number":9,"color":"hearts"},{"number":9,"color":"clubs"}]}`
+ <-- Start Send --> 
+
+{"type":"DEAL_CARDS","data":[{"number":13,"color":"spades"},{"number":9,"color":"diamonds"},{"number":12,"color":"hearts"},{"number":11,"color":"hearts"},{"number":10,"color":"hearts"},{"number":8,"color":"clubs"},{"number":11,"color":"spades"},{"number":9,"color":"hearts"},{"number":9,"color":"clubs"}]}
+
+ <-- End Send -->
 
 `{"type":"REQUEST_TRUMPF","data":false}`
 
