@@ -53,3 +53,6 @@ Note: sessionChoice can be: `undefined`, "CREATE_NEW", "AUTO_JOIN" or "JOIN_EXIS
 
 
 
+
+`{"type":"BROADCAST_STICH","data":{"name":"Client 2","id":1,"playedCards":[{"number":13,"color":"spades"},{"number":9,"color":"spades"},{"number":12,"color":"spades"},{"number":6,"color":"spades"}],"teams":[{"name":"Team 2","points":42,"currentRoundPoints":42},{"name":"Team 1","points":0,"currentRoundPoints":0}]}}`
+
