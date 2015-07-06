@@ -30,6 +30,7 @@ Note: sessionChoice can be: `undefined`, "CREATE_NEW", "AUTO_JOIN" or "JOIN_EXIS
 <-- Start receive -->
 `{"type":"CHOOSE_CARD","data":{"number":13,"color":"spades"}}`
 <-- End receive -->
+
 <-- Start Broadcast -->
  <-- Start Send --> 
 `{"type":"PLAYED_CARDS","data":[{"number":13,"color":"spades"}]}`
@@ -40,19 +41,26 @@ Note: sessionChoice can be: `undefined`, "CREATE_NEW", "AUTO_JOIN" or "JOIN_EXIS
  <-- Start Send --> 
 `{"type":"PLAYED_CARDS","data":[{"number":13,"color":"spades"}]}`
  <-- End Send -->
+
  <-- Start Send --> 
+
 `{"type":"PLAYED_CARDS","data":[{"number":13,"color":"spades"}]}`
+
  <-- End Send -->
 <-- End broadcast -->
+
 <-- Start request -->
 `{"type":"REQUEST_CARD","data":[{"number":13,"color":"spades"}]}`
 <-- End request -->
+
 <-- Start receive -->
 `{"type":"CHOOSE_CARD","data":{"number":9,"color":"spades"}}`
 <-- End receive -->
 
 
 
-
+<-- Start Broadcast -->
+[....]
 `{"type":"BROADCAST_STICH","data":{"name":"Client 2","id":1,"playedCards":[{"number":13,"color":"spades"},{"number":9,"color":"spades"},{"number":12,"color":"spades"},{"number":6,"color":"spades"}],"teams":[{"name":"Team 2","points":42,"currentRoundPoints":42},{"name":"Team 1","points":0,"currentRoundPoints":0}]}}`
-
+[.....]
+<-- End Broadcast -->
