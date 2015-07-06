@@ -5,7 +5,9 @@
 `{"type":"REQUEST_SESSION_CHOICE","data":[]}`
 
 
-`{"type":"CHOOSE_SESSION","data":{"sessionChoice":"CREATE_NEW","sessionName":"Session 1"}}`
+`{"type":"CHOOSE_SESSION","data":{
+"sessionChoice":"CREATE_NEW","sessionName":"Session 1"}
+}`
 
 Note: sessionChoice can be: `undefined`, "CREATE_NEW", "AUTO_JOIN" or "JOIN_EXISTING"
 
