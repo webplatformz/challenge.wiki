@@ -1,5 +1,14 @@
 To see the message content please refer to https://github.com/webplatformz/challenge/blob/master/shared/messages/messages.js
 
+### Session handling
+
+* Client connects to server
+* REQUEST_PLAYER_NAME from server to client
+* CHOOSE_PLAYER_NAME from client to server
+* REQUEST_SESSION_CHOICE from server to client
+* CHOOSE_SESSION from client to server
+
+### Game
 * DEAL_CARDS to all 4 players (each player receives 9 cards)
 * REQUEST_TRUMPF to player 0
 * CHOOSE_TRUMPF from player 0 to Server
