@@ -17,9 +17,12 @@ Note: sessionChoice can be: `undefined`, "CREATE_NEW", "AUTO_JOIN" or "JOIN_EXIS
 
 `{"type":"BROADCAST_TRUMPF","data":{"mode":"Trumpf","trumpfColor":"spades"}}`
 
+* Start Game Cycle
 
 <-- Start request -->
+
 `{"type":"REQUEST_CARD","data":[]}`
+
 <-- End request -->
 <-- Start receive -->
 `{"type":"CHOOSE_CARD","data":{"number":13,"color":"spades"}}`
