@@ -68,3 +68,37 @@ Note: sessionChoice can be: `undefined`, "CREATE_NEW", "AUTO_JOIN" or "JOIN_EXIS
 [.....]
 
 <-- End Broadcast -->
+
+
+
+
+
+
+<-- Start Broadcast -->
+ <-- Start Send --> 
+{"type":"BROADCAST_GAME_FINISHED","data":[{"name":"Team 2","points":2178,"currentRoundPoints":2128},{"name":"Team 2","points":2178,"currentRoundPoints":2128}]}
+ <-- End Send -->
+ <-- Start Send --> 
+{"type":"BROADCAST_GAME_FINISHED","data":[{"name":"Team 2","points":2178,"currentRoundPoints":2128},{"name":"Team 2","points":2178,"currentRoundPoints":2128}]}
+ <-- End Send -->
+ <-- Start Send --> 
+{"type":"BROADCAST_GAME_FINISHED","data":[{"name":"Team 2","points":2178,"currentRoundPoints":2128},{"name":"Team 2","points":2178,"currentRoundPoints":2128}]}
+ <-- End Send -->
+ <-- Start Send --> 
+{"type":"BROADCAST_GAME_FINISHED","data":[{"name":"Team 2","points":2178,"currentRoundPoints":2128},{"name":"Team 2","points":2178,"currentRoundPoints":2128}]}
+ <-- End Send -->
+<-- End broadcast -->
+<-- Start Broadcast -->
+ <-- Start Send --> 
+{"type":"BROADCAST_WINNER_TEAM","data":{"name":"Team 1","points":2532,"currentRoundPoints":2432}}
+ <-- End Send -->
+ <-- Start Send --> 
+{"type":"BROADCAST_WINNER_TEAM","data":{"name":"Team 1","points":2532,"currentRoundPoints":2432}}
+ <-- End Send -->
+ <-- Start Send --> 
+{"type":"BROADCAST_WINNER_TEAM","data":{"name":"Team 1","points":2532,"currentRoundPoints":2432}}
+ <-- End Send -->
+ <-- Start Send --> 
+{"type":"BROADCAST_WINNER_TEAM","data":{"name":"Team 1","points":2532,"currentRoundPoints":2432}}
+ <-- End Send -->
+<-- End broadcast -->
