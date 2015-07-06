@@ -10,3 +10,40 @@
 Note: sessionChoice can be: `undefined`, "CREATE_NEW", "AUTO_JOIN" or "JOIN_EXISTING"
 
 `{"type":"DEAL_CARDS","data":[{"number":13,"color":"spades"},{"number":9,"color":"diamonds"},{"number":12,"color":"hearts"},{"number":11,"color":"hearts"},{"number":10,"color":"hearts"},{"number":8,"color":"clubs"},{"number":11,"color":"spades"},{"number":9,"color":"hearts"},{"number":9,"color":"clubs"}]}`
+
+`{"type":"REQUEST_TRUMPF","data":false}`
+
+`{"type":"CHOOSE_TRUMPF","data":{"mode":"Trumpf","trumpfColor":"spades"}}`
+
+`{"type":"BROADCAST_TRUMPF","data":{"mode":"Trumpf","trumpfColor":"spades"}}`
+
+
+<-- Start request -->
+`{"type":"REQUEST_CARD","data":[]}`
+<-- End request -->
+<-- Start receive -->
+`{"type":"CHOOSE_CARD","data":{"number":13,"color":"spades"}}`
+<-- End receive -->
+<-- Start Broadcast -->
+ <-- Start Send --> 
+`{"type":"PLAYED_CARDS","data":[{"number":13,"color":"spades"}]}`
+ <-- End Send -->
+ <-- Start Send --> 
+`{"type":"PLAYED_CARDS","data":[{"number":13,"color":"spades"}]}`
+ <-- End Send -->
+ <-- Start Send --> 
+`{"type":"PLAYED_CARDS","data":[{"number":13,"color":"spades"}]}`
+ <-- End Send -->
+ <-- Start Send --> 
+`{"type":"PLAYED_CARDS","data":[{"number":13,"color":"spades"}]}`
+ <-- End Send -->
+<-- End broadcast -->
+<-- Start request -->
+`{"type":"REQUEST_CARD","data":[{"number":13,"color":"spades"}]}`
+<-- End request -->
+<-- Start receive -->
+`{"type":"CHOOSE_CARD","data":{"number":9,"color":"spades"}}`
+<-- End receive -->
+
+
+
