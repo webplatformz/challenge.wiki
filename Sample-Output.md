@@ -1,5 +1,6 @@
 # * Setup Game
 
+### From Server to Client
 `<-- Start request -->
 
 {"type":"REQUEST_PLAYER_NAME"}
