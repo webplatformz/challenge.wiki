@@ -1,0 +1,1 @@
+See here: http://www.jassinfo.ch/f_jassregeln.html
