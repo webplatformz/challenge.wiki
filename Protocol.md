@@ -4,9 +4,6 @@ To see the message content please refer to https://github.com/webplatformz/chall
 
 * Client connects to server
 * REQUEST_PLAYER_NAME from server to client
-
-`{"type":"REQUEST_PLAYER_NAME"}`
-
 * CHOOSE_PLAYER_NAME from client to server
 * REQUEST_SESSION_CHOICE from server to client
 * CHOOSE_SESSION from client to server
