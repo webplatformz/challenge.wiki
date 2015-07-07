@@ -38,15 +38,15 @@ Note: sessionChoice can be: `undefined`, "CREATE_NEW", "AUTO_JOIN" or "JOIN_EXIS
 
 <-- Start Send --> 
 
-{"type":"DEAL_CARDS","data":[{"number":13,"color":"spades"},{"number":9,"color":"diamonds"},{"number":12,"color":"hearts"},{"number":11,"color":"hearts"},{"number":10,"color":"hearts"},{"number":8,"color":"clubs"},{"number":11,"color":"spades"},{"number":9,"color":"hearts"},{"number":9,"color":"clubs"}]}
+{"type":"DEAL_CARDS","data":[{"number":13,"color":"SPADES"},{"number":9,"color":"DIAMONDS"},{"number":12,"color":"HEARTS"},{"number":11,"color":"HEARTS"},{"number":10,"color":"HEARTS"},{"number":8,"color":"CLUBS"},{"number":11,"color":"SPADES"},{"number":9,"color":"HEARTS"},{"number":9,"color":"CLUBS"}]}
 
  <-- End Send -->
 
 `{"type":"REQUEST_TRUMPF","data":false}`
 
-`{"type":"CHOOSE_TRUMPF","data":{"mode":"Trumpf","trumpfColor":"spades"}}`
+`{"type":"CHOOSE_TRUMPF","data":{"mode":"TRUMPF","trumpfColor":"SPADES"}}`
 
-`{"type":"BROADCAST_TRUMPF","data":{"mode":"Trumpf","trumpfColor":"spades"}}`
+`{"type":"BROADCAST_TRUMPF","data":{"mode":"TRUMPF","trumpfColor":"SPADES"}}`
 
 
 <-- Start request -->
@@ -57,7 +57,7 @@ Note: sessionChoice can be: `undefined`, "CREATE_NEW", "AUTO_JOIN" or "JOIN_EXIS
 
 <-- Start receive -->
 
-`{"type":"CHOOSE_CARD","data":{"number":13,"color":"spades"}}`
+`{"type":"CHOOSE_CARD","data":{"number":13,"color":"SPADES"}}`
 
 <-- End receive -->
 
@@ -65,24 +65,24 @@ Note: sessionChoice can be: `undefined`, "CREATE_NEW", "AUTO_JOIN" or "JOIN_EXIS
 
  <-- Start Send --> 
 
-`{"type":"PLAYED_CARDS","data":[{"number":13,"color":"spades"}]}`
+`{"type":"PLAYED_CARDS","data":[{"number":13,"color":"SPADES"}]}`
 
  <-- End Send -->
 
  <-- Start Send --> 
 
-`{"type":"PLAYED_CARDS","data":[{"number":13,"color":"spades"}]}`
+`{"type":"PLAYED_CARDS","data":[{"number":13,"color":"SPADES"}]}`
  <-- End Send -->
 
  <-- Start Send --> 
 
-`{"type":"PLAYED_CARDS","data":[{"number":13,"color":"spades"}]}`
+`{"type":"PLAYED_CARDS","data":[{"number":13,"color":"SPADES"}]}`
 
  <-- End Send -->
 
  <-- Start Send --> 
 
-`{"type":"PLAYED_CARDS","data":[{"number":13,"color":"spades"}]}`
+`{"type":"PLAYED_CARDS","data":[{"number":13,"color":"SPADES"}]}`
 
  <-- End Send -->
 
@@ -90,13 +90,13 @@ Note: sessionChoice can be: `undefined`, "CREATE_NEW", "AUTO_JOIN" or "JOIN_EXIS
 
 <-- Start request -->
 
-`{"type":"REQUEST_CARD","data":[{"number":13,"color":"spades"}]}`
+`{"type":"REQUEST_CARD","data":[{"number":13,"color":"SPADES"}]}`
 
 <-- End request -->
 
 <-- Start receive -->
 
-`{"type":"CHOOSE_CARD","data":{"number":9,"color":"spades"}}`
+`{"type":"CHOOSE_CARD","data":{"number":9,"color":"SPADES"}}`
 
 <-- End receive -->
 
@@ -106,7 +106,7 @@ Note: sessionChoice can be: `undefined`, "CREATE_NEW", "AUTO_JOIN" or "JOIN_EXIS
 
 [....]
 
-`{"type":"BROADCAST_STICH","data":{"name":"Client 2","id":1,"playedCards":[{"number":13,"color":"spades"},{"number":9,"color":"spades"},{"number":12,"color":"spades"},{"number":6,"color":"spades"}],"teams":[{"name":"Team 2","points":42,"currentRoundPoints":42},{"name":"Team 1","points":0,"currentRoundPoints":0}]}}`
+`{"type":"BROADCAST_STICH","data":{"name":"Client 2","id":1,"playedCards":[{"number":13,"color":"SPADES"},{"number":9,"color":"SPADES"},{"number":12,"color":"SPADES"},{"number":6,"color":"SPADES"}],"teams":[{"name":"Team 2","points":42,"currentRoundPoints":42},{"name":"Team 1","points":0,"currentRoundPoints":0}]}}`
 
 [.....]
 
