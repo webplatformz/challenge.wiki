@@ -46,7 +46,7 @@ Note: sessionChoice can be: `undefined`, "CREATE_NEW", "AUTO_JOIN" or "JOIN_EXIS
 
 `{"type":"CHOOSE_TRUMPF","data":{"mode":"TRUMPF","trumpfColor":"SPADES"}}`
 
-Note: mode can be: `TRUMPF`, "OBEABE", "UNDEUFE" or "SCHIEBE". trumpfColor is mandatory for mode TRUMPF
+Note: mode can be: "TRUMPF", "OBEABE", "UNDEUFE" or "SCHIEBE". trumpfColor is mandatory for mode TRUMPF
 
 `{"type":"BROADCAST_TRUMPF","data":{"mode":"TRUMPF","trumpfColor":"SPADES"}}`
 
