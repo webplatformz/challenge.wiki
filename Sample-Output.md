@@ -188,79 +188,67 @@ The subsequent card requests from the server to the players contain the cards th
 
 When all four players have played their card, the server sends out a broadcast announcing the trick.
 
+```
+{
+	"type" : "BROADCAST_STICH",
+	"data" : {
+		"name" : "Client 2",
+		"id" : 1,
+		"playedCards" : [{
+				"number" : 13,
+				"color" : "SPADES"
+			}, {
+				"number" : 9,
+				"color" : "SPADES"
+			}, {
+				"number" : 12,
+				"color" : "SPADES"
+			}, {
+				"number" : 6,
+				"color" : "SPADES"
+			}
+		],
+		"teams" : [{
+				"name" : "Team 2",
+				"points" : 42,
+				"currentRoundPoints" : 42
+			}, {
+				"name" : "Team 1",
+				"points" : 0,
+				"currentRoundPoints" : 0
+			}
+		]
+	}
+}
+```
 
+When all 9 rounds are played, the server sends a broadcast to all players.
 
-#### Request: From Server
-#### Receive: To Server
+```
+{
+	"type" : "BROADCAST_GAME_FINISHED",
+	"data" : [{
+			"name" : "Team 2",
+			"points" : 2178,
+			"currentRoundPoints" : 2128
+		}, {
+			"name" : "Team 2",
+			"points" : 2178,
+			"currentRoundPoints" : 2128
+		}
+	]
+}
+```
 
+When a team has reached 2500 points, the winner is announced to all players.
 
-
-<-- Start Broadcast -->
-
-[....]
-
-`{"type":"BROADCAST_STICH","data":{"name":"Client 2","id":1,"playedCards":[{"number":13,"color":"SPADES"},{"number":9,"color":"SPADES"},{"number":12,"color":"SPADES"},{"number":6,"color":"SPADES"}],"teams":[{"name":"Team 2","points":42,"currentRoundPoints":42},{"name":"Team 1","points":0,"currentRoundPoints":0}]}}`
-
-[.....]
-
-<-- End Broadcast -->
-
-
-
-
-
-
-<-- Start Broadcast -->
-
- <-- Start Send --> 
-
-{"type":"BROADCAST_GAME_FINISHED","data":[{"name":"Team 2","points":2178,"currentRoundPoints":2128},{"name":"Team 2","points":2178,"currentRoundPoints":2128}]}
-
- <-- End Send -->
-
- <-- Start Send --> 
-
-{"type":"BROADCAST_GAME_FINISHED","data":[{"name":"Team 2","points":2178,"currentRoundPoints":2128},{"name":"Team 2","points":2178,"currentRoundPoints":2128}]}
-
- <-- End Send -->
-
- <-- Start Send --> 
-
-{"type":"BROADCAST_GAME_FINISHED","data":[{"name":"Team 2","points":2178,"currentRoundPoints":2128},{"name":"Team 2","points":2178,"currentRoundPoints":2128}]}
-
- <-- End Send -->
-
- <-- Start Send --> 
-
-{"type":"BROADCAST_GAME_FINISHED","data":[{"name":"Team 2","points":2178,"currentRoundPoints":2128},{"name":"Team 2","points":2178,"currentRoundPoints":2128}]}
-
- <-- End Send -->
-
-<-- End broadcast -->
-
-<-- Start Broadcast -->
-
- <-- Start Send --> 
-
-{"type":"BROADCAST_WINNER_TEAM","data":{"name":"Team 1","points":2532,"currentRoundPoints":2432}}
-
- <-- End Send -->
-
- <-- Start Send --> 
-
-{"type":"BROADCAST_WINNER_TEAM","data":{"name":"Team 1","points":2532,"currentRoundPoints":2432}}
-
- <-- End Send -->
-
- <-- Start Send --> 
-{"type":"BROADCAST_WINNER_TEAM","data":{"name":"Team 1","points":2532,"currentRoundPoints":2432}}
-
- <-- End Send -->
-
- <-- Start Send --> 
-
-{"type":"BROADCAST_WINNER_TEAM","data":{"name":"Team 1","points":2532,"currentRoundPoints":2432}}
-
- <-- End Send -->
-
-<-- End broadcast -->
+```
+{
+	"type" : "BROADCAST_WINNER_TEAM",
+	"data" : {
+		"name" : "Team 1",
+		"points" : 2532,
+		"currentRoundPoints" : 2432
+	}
+}
+```
