@@ -115,7 +115,18 @@ One player receives the `REQUEST_TRUMPF` message. He has to choose a trumpf by s
 
 Note: mode can be: "TRUMPF", "OBEABE", "UNDEUFE" or "SCHIEBE". trumpfColor is mandatory for mode TRUMPF
 
-When the player chooses `SCHIEBE` as trumpf, his partner player receives the `REQUEST_TRUMPF` message, this time with `data` set to true to indicate that he can not use `SCHIEBE` again and actually has to choose a trumpf.
+When the player chooses `SCHIEBE` as trumpf, a BROADCAST_TRUMPF message will be sent to all clients:
+
+```
+{
+	"type" : "BROADCAST_TRUMPF",
+	"data" : {
+		"mode" : "SCHIEBE"
+	}
+}
+```
+
+His partner player receives the `REQUEST_TRUMPF` message, this time with `data` set to true to indicate that he can not use `SCHIEBE` again and actually has to choose a trumpf.
 
 ```
 {
