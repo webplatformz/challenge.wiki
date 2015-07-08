@@ -53,6 +53,10 @@ The client joins a session by sending:
 
 ## Play the Game
 
+### Receive teams
+
+The first thing the server broadcasts when starting a game is the array of teams and players:
+
 ### Receive cards
 
 The server deals cards and sends 9 cards to each player:
