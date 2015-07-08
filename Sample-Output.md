@@ -1,55 +1,83 @@
-### Request: from Server to Client
+## Join a game
 
-### Receive: from Client to Server
+### Connect to the Server using Websockets
 
-<-- Start request -->
+### Choose player name
 
+The server asks the client for the player name:
+
+```
 {"type":"REQUEST_PLAYER_NAME"}
+```
 
-<-- End request -->
+The client answers with this message:
 
-
-<-- Start receive -->
-
+```
 {"type":"CHOOSE_PLAYER_NAME","data":"Client 1"}
+```
 
-<-- End receive -->
+`data`: Player name as string
 
+### Join a Game (aka Session)
 
-<-- Start request -->
+Server asks client for session:
 
+```
 {"type":"REQUEST_SESSION_CHOICE","data":[]}
+```
 
-<-- End request -->
+`data`: Existing sessions (games) as array of strings.
 
-Note: `data` is a List of available Sessions
+The client joins a session by sending: 
 
-
-<-- Start receive -->
-
+```
 {"type":"CHOOSE_SESSION","data":{"sessionChoice":"CREATE_NEW","sessionName":"Session 1"}}
+```
 
-<-- End receive -->
-
-Note: sessionChoice can be: `undefined`, "CREATE_NEW", "AUTO_JOIN" or "JOIN_EXISTING"
+`sessionChoice` can be: `undefined`, `CREATE_NEW`, `AUTO_JOIN` or `JOIN_EXISTING`. When using `AUTO_JOIN` the session is automatically created if it does not exist yet.
 
 
-* Start Game Cycle
+## Play the Game
 
-<-- Start Send --> 
+### Receive cards
 
+The server deals cards and sends 9 cards to each player:
+
+```
 {"type":"DEAL_CARDS","data":[{"number":13,"color":"SPADES"},{"number":9,"color":"DIAMONDS"},{"number":12,"color":"HEARTS"},{"number":11,"color":"HEARTS"},{"number":10,"color":"HEARTS"},{"number":8,"color":"CLUBS"},{"number":11,"color":"SPADES"},{"number":9,"color":"HEARTS"},{"number":9,"color":"CLUBS"}]}
+```
 
- <-- End Send -->
+One player receives the `REQUEST_TRUMPF` message. He has to choose a trumpf by sending back the `CHOOSE_TRUMPF` message.
 
-`{"type":"REQUEST_TRUMPF","data":false}`
+### Choose trumpf
 
-`{"type":"CHOOSE_TRUMPF","data":{"mode":"TRUMPF","trumpfColor":"SPADES"}}`
+```
+{"type":"REQUEST_TRUMPF","data":false}
+```
+
+```
+{"type":"CHOOSE_TRUMPF","data":{"mode":"TRUMPF","trumpfColor":"SPADES"}}
+```
 
 Note: mode can be: "TRUMPF", "OBEABE", "UNDEUFE" or "SCHIEBE". trumpfColor is mandatory for mode TRUMPF
 
-`{"type":"BROADCAST_TRUMPF","data":{"mode":"TRUMPF","trumpfColor":"SPADES"}}`
+When the player chooses `SCHIEBE` as trumpf, his partner player receives the `REQUEST_TRUMPF` message, this time with `data` set to true to indicate that he can not use `SCHIEBE` again and actually has to choose a trumpf.
 
+```
+{"type":"REQUEST_TRUMPF","data":true}
+```
+
+When the trumpf is chosen, it is broadcasted to all players:
+
+```
+{"type":"BROADCAST_TRUMPF","data":{"mode":"TRUMPF","trumpfColor":"SPADES"}}
+```
+
+
+### Play cards
+
+#### Request: From Server
+#### Receive: To Server
 
 <-- Start request -->
 
