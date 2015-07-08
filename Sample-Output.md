@@ -64,12 +64,24 @@ The first thing the server broadcasts when starting a game is the array of teams
             {
                 name: "Team 1",
                 players: [
-
+                    {
+                        name: "Player 1",
+                        id: 0
+                    }, {
+                        name: "Player 3",
+                        id: 2
+                    }
                 ]
             }, {
                 name: "Team 2",
                 players: [
-
+                    {
+                        name: "Player 2",
+                        id: 1
+                    }, {
+                        name: "Player 4",
+                        id: 3
+                    }
                 ]
             }
         ]
