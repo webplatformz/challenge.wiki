@@ -139,59 +139,59 @@ When the trumpf is chosen, it is broadcasted to all players:
 
 ### Play cards
 
+The server asks each player for a card:
+
+```
+{
+	"type" : "REQUEST_CARD",
+	"data" : []
+}
+```
+
+The players respond with their card choice:
+
+```
+{
+	"type" : "CHOOSE_CARD",
+	"data" : {
+		"number" : 13,
+		"color" : "SPADES"
+	}
+}
+```
+
+The played card is then broadcasted to all players:
+
+```
+{
+	"type" : "PLAYED_CARDS",
+	"data" : [{
+			"number" : 13,
+			"color" : "SPADES"
+		}
+	]
+}
+```
+
+The subsequent card requests from the server to the players contain the cards that are already on the table.
+
+```
+{
+	"type" : "REQUEST_CARD",
+	"data" : [{
+			"number" : 13,
+			"color" : "SPADES"
+		}
+	]
+}
+```
+
+When all four players have played their card, the server sends out a broadcast announcing the trick.
+
+
+
 #### Request: From Server
 #### Receive: To Server
-
-<-- Start request -->
-
-`{"type":"REQUEST_CARD","data":[]}`
-
-<-- End request -->
-
-<-- Start receive -->
-
-`{"type":"CHOOSE_CARD","data":{"number":13,"color":"SPADES"}}`
-
-<-- End receive -->
-
-<-- Start Broadcast -->
-
- <-- Start Send --> 
-
-`{"type":"PLAYED_CARDS","data":[{"number":13,"color":"SPADES"}]}`
-
- <-- End Send -->
-
- <-- Start Send --> 
-
-`{"type":"PLAYED_CARDS","data":[{"number":13,"color":"SPADES"}]}`
- <-- End Send -->
-
- <-- Start Send --> 
-
-`{"type":"PLAYED_CARDS","data":[{"number":13,"color":"SPADES"}]}`
-
- <-- End Send -->
-
- <-- Start Send --> 
-
-`{"type":"PLAYED_CARDS","data":[{"number":13,"color":"SPADES"}]}`
-
- <-- End Send -->
-
-<-- End broadcast -->
-
-<-- Start request -->
-
-`{"type":"REQUEST_CARD","data":[{"number":13,"color":"SPADES"}]}`
-
-<-- End request -->
-
-<-- Start receive -->
-
-`{"type":"CHOOSE_CARD","data":{"number":9,"color":"SPADES"}}`
-
-<-- End receive -->
 
 
 
