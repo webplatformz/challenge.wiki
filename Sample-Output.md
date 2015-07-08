@@ -150,7 +150,7 @@ When the trumpf is chosen, it is broadcasted to all players:
 
 ### Play cards
 
-The server asks each player for a card:
+The server asks each player for a card. As data he sends the cards already played this cycle.
 
 ```
 {
