@@ -57,6 +57,25 @@ The client joins a session by sending:
 
 The first thing the server broadcasts when starting a game is the array of teams and players:
 
+```
+{
+	"type" : "BROADCAST_TEAMS",
+	"data" : [
+            {
+                name: "Team 1",
+                players: [
+
+                ]
+            }, {
+                name: "Team 2",
+                players: [
+
+                ]
+            }
+        ]
+}
+```
+
 ### Receive cards
 
 The server deals cards and sends 9 cards to each player:
