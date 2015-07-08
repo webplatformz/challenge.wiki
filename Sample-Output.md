@@ -150,7 +150,7 @@ When the trumpf is chosen, it is broadcasted to all players:
 
 ### Play cards
 
-The server asks each player for a card. As data he sends the cards already played this cycle.
+The server asks each player for a card.
 
 ```
 {
@@ -164,6 +164,18 @@ The players respond with their card choice:
 ```
 {
 	"type" : "CHOOSE_CARD",
+	"data" : {
+		"number" : 13,
+		"color" : "SPADES"
+	}
+}
+```
+
+If for any reason, the card is invalid, the player will receive a REJECT_CARD followed by another REQUEST_CARD where he can try another CHOOSE_CARD.
+
+```
+{
+	"type" : "REJECT_CARD",
 	"data" : {
 		"number" : 13,
 		"color" : "SPADES"
