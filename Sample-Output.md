@@ -1,3 +1,14 @@
+## Basics
+
+If you send a message which the server cannot parse, you will receive a `BAD_MESSAGE` with your sent message as payload:
+
+```
+{
+	"type" : "BAD_MESSAGE",
+	"data" : {the message you sent}
+}
+```
+
 ## Join a game
 
 ### Connect to the Server using Websockets
