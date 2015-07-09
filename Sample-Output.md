@@ -48,7 +48,7 @@ The client joins a session by sending:
 }
 ```
 
-`sessionChoice` can be: `undefined`, `CREATE_NEW`, `AUTO_JOIN` or `JOIN_EXISTING`. When using `AUTO_JOIN` the session is automatically created if it does not exist yet.
+`sessionChoice` can be: `undefined`, `CREATE_NEW`, `AUTOJOIN` or `JOIN_EXISTING`. When using `AUTO_JOIN` the session is automatically created if it does not exist yet.
 
 After joining a session all connected clients will receive a `SESSION_JOINED`.
 
