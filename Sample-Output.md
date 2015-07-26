@@ -9,6 +9,15 @@ If you send a message which the server cannot parse, you will receive a `BAD_MES
 }
 ```
 
+If the client sends a message which can be parsed, but has a required property missing or an unexpected value in it the server sends another `BAD_MESSAGE` to the client. The data payload in this case will be an object with the properties which have errors containing those errors as Strings in an Array like this:
+
+```
+{
+	"type" : "BAD_MESSAGE",
+	"data" : {<attribute>: [<error>, <error>, ...]}
+}
+```
+
 ## Join a game
 
 ### Connect to the Server using Websockets
