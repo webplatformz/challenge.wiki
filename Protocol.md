@@ -24,5 +24,5 @@ To see the message content please refer to https://github.com/webplatformz/chall
 * REQUEST_CARD starting from player that made the "Stich"
 * and so forth until all cards are played
 * BROADCAST_GAME_FINISHED
-* then more games are played until one player has 2500 points
+* then more games are played until one team has 2500 points
 * BROADCAST_WINNER_TEAM
