@@ -14,6 +14,7 @@ To see the message content please refer to https://github.com/webplatformz/chall
 * CHOOSE_SESSION from client to server
 
 ### Game
+* BROADCAST_TEAMS to all 4 players (array of teams with array of players in it)
 * DEAL_CARDS to all 4 players (each player receives 9 cards)
 * REQUEST_TRUMPF to player 0
 * CHOOSE_TRUMPF from player 0 to Server
