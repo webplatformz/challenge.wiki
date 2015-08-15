@@ -1,7 +1,7 @@
 To see sample message output, please refer to: 
 https://github.com/webplatformz/challenge/wiki/Sample-Output
 
-To see the message content please refer to https://github.com/webplatformz/challenge/blob/master/shared/messages/messages.js
+To see the message content please refer to https://github.com/webplatformz/challenge/blob/master/shared/messages/messages.js and https://github.com/webplatformz/challenge/blob/master/shared/messages/messageType.js
 
 
 
