@@ -7,4 +7,5 @@ To understand the communication between client and server, take a look at our sa
 All Messages are described here: [Protocol](https://github.com/webplatformz/challenge/wiki/Protocol)
 
 For Bot Skeletons you might check out this links:
+
 [Java 8 Bot](https://github.com/adiherzog/JassBotSkeleton)
