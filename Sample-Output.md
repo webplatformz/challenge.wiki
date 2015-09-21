@@ -63,12 +63,15 @@ The client joins a session by sending:
 	"type" : "CHOOSE_SESSION",
 	"data" : {
 		"sessionChoice" : "CREATE_NEW",
-		"sessionName" : "Session 1"
+		"sessionName" : "Session 1",
+                "sessionType" : "SINGLE_GAME"
 	}
 }
 ```
 
 `sessionChoice` can be: `undefined`, `CREATE_NEW`, `AUTOJOIN` or `JOIN_EXISTING`. When using `AUTOJOIN` the session is automatically created if it does not exist yet.
+
+If a new session is created the optional field `sessionType` can either be `SINGLE_GAME` or `TOURNAMENT`. If omitted it defaults to `SINGLE_GAME`.
 
 After joining a session all connected clients will receive a `SESSION_JOINED`.
 
