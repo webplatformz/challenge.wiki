@@ -64,7 +64,7 @@ The client joins a session by sending:
 	"data" : {
 		"sessionChoice" : "CREATE_NEW",
 		"sessionName" : "Session 1",
-                "sessionType" : "SINGLE_GAME"
+		"sessionType" : "SINGLE_GAME"
 	}
 }
 ```
