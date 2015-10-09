@@ -8,4 +8,4 @@ All Messages are described here: [Protocol](https://github.com/webplatformz/chal
 
 For Bot Skeletons you might check out this links:
 
-[Java 8 Bot](https://github.com/adiherzog/JassBotSkeleton)
+[Bot Skeletons](https://github.com/webplatformz/challenge/wiki/Bot-Skeletons)
