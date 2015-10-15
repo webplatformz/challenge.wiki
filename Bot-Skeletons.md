@@ -4,3 +4,4 @@ Don't worry about setting up the basic infrastructure, start writing the brain o
 * Java 8: https://github.com/adiherzog/JassBotSkeleton
 * Java: https://github.com/fluescher/jass-challenge-client-java
 * C#: Ask [adiherzog](https://github.com/adiherzog)
+* Kotlin: https://github.com/forkch/KotlinJassBot-Skeleto (in a buggy state right now)
