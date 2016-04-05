@@ -9,7 +9,8 @@ At the beginning the opensource jass server is given an can be used to test your
 
 * You have to dublicate your bot to form a team
 * Your bots are **NOT** allowed to communicate with each other
-* 
-
+* A wrongly communicating bot will always lose
+* You are only allowed to use bot skeletons. Using other bot implementation (opensource) is not allowed
 
 ## Winnner
+At the end a final tournament will be started and evaluates the best bot ([Glicko 2](https://github.com/mmai/glicko2js))
