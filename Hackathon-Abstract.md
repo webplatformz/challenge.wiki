@@ -1,3 +1,9 @@
+# Big Picture
+
+![picture illustrate main system overview]
+(./varia/BigPicture.png)
+
+
 # Abstract
 The jass challenge hackathon is for every jass and/or KI enthusiast who wants to compete against other bot implementations. You are asked to implement a jass bot in your favorable programming language which will communicate with a given server.
 
