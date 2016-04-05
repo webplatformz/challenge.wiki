@@ -13,4 +13,4 @@ At the beginning the opensource jass server is given an can be used to test your
 * You are only allowed to use bot skeletons. Using other bot implementation (opensource) is not allowed
 
 ## Winnner
-At the end a final tournament will be started and evaluates the best bot ([Glicko 2](https://github.com/mmai/glicko2js))
+At the end a final tournament will be started and evaluates the best bot ([Glicko 2](https://github.com/mmai/glicko2js)). The winning team will get two GoPro cameras as a reward.
