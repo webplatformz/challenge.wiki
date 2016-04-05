@@ -21,11 +21,6 @@ Depending on your setup, you might also need to go through the *get node running
 
 https://github.com/nodejs/node-gyp/issues/629#issuecomment-153196245
 
-Depending on your setup, you might also need to update node-gyp:
-    $ npm install -g node-gyp@latest
-    $ node-gyp -v
-    v3.3.1
-
 ##Environment
 
 
