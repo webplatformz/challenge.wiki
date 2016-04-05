@@ -359,7 +359,7 @@ When all 9 rounds are played, the server sends a broadcast to all players.
 
 When a team has reached 2500 points, the winner is announced to all players.
 
-```Javascript
+```json
 {
 	"type" : "BROADCAST_WINNER_TEAM",
 	"data" : {
