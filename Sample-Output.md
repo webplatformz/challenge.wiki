@@ -11,7 +11,7 @@ If you send a message which the server cannot parse, you will receive a `BAD_MES
 
 If the client sends a message which can be parsed, but has a required property missing or an unexpected value in it the server sends another `BAD_MESSAGE` to the client. The data payload in this case will be an object with the properties which have errors containing those errors as Strings in an Array like this:
 
-```
+```Javascript
 {
 	"type" : "BAD_MESSAGE",
 	"data" : {<attribute>: [<error>, <error>, ...]}
@@ -26,7 +26,7 @@ If the client sends a message which can be parsed, but has a required property m
 
 The server asks the client for the player name:
 
-```
+```Javascript
 {
 	"type" : "REQUEST_PLAYER_NAME"
 }
@@ -34,7 +34,7 @@ The server asks the client for the player name:
 
 The client answers with this message:
 
-```
+```Javascript
 {
 	"type" : "CHOOSE_PLAYER_NAME",
 	"data" : "Client 1"
@@ -47,7 +47,7 @@ The client answers with this message:
 
 Server asks client for session:
 
-```
+```Javascript
 {
 	"type" : "REQUEST_SESSION_CHOICE",
 	"data" : []
@@ -58,7 +58,7 @@ Server asks client for session:
 
 The client joins a session by sending: 
 
-```
+```Javascript
 {
 	"type" : "CHOOSE_SESSION",
 	"data" : {
@@ -71,7 +71,7 @@ The client joins a session by sending:
 
 For tournaments use:
 
-```
+```Javascript
 {
 	"type" : "CHOOSE_SESSION",
 	"data" : {
@@ -87,7 +87,7 @@ If a new session is created the optional field `sessionType` can either be `SING
 
 After joining a session all connected clients will receive a `SESSION_JOINED`.
 
-```
+```Javascript
 {
 	"type" : "SESSION_JOINED",
 	"data" : {
@@ -116,7 +116,7 @@ After joining a session all connected clients will receive a `SESSION_JOINED`.
 
 The first thing the server broadcasts when starting a game is the array of teams and players:
 
-```
+```Javascript
 {
 	"type" : "BROADCAST_TEAMS",
 	"data" : [
@@ -151,7 +151,7 @@ The first thing the server broadcasts when starting a game is the array of teams
 
 The server deals cards and sends 9 cards to each player:
 
-```
+```Javascript
 {
 	"type" : "DEAL_CARDS",
 	"data" : [{
@@ -190,14 +190,14 @@ The server deals cards and sends 9 cards to each player:
 
 One player receives the `REQUEST_TRUMPF` message. He has to choose a trumpf by sending back the `CHOOSE_TRUMPF` message.
 
-```
+```Javascript
 {
 	"type" : "REQUEST_TRUMPF",
 	"data" : false
 }
 ```
 
-```
+```Javascript
 {
 	"type" : "CHOOSE_TRUMPF",
 	"data" : {
@@ -211,7 +211,7 @@ Note: mode can be: "TRUMPF", "OBEABE", "UNDEUFE" or "SCHIEBE". trumpfColor is ma
 
 When the player chooses `SCHIEBE` as trumpf, a BROADCAST_TRUMPF message will be sent to all clients:
 
-```
+```Javascript
 {
 	"type" : "BROADCAST_TRUMPF",
 	"data" : {
@@ -222,7 +222,7 @@ When the player chooses `SCHIEBE` as trumpf, a BROADCAST_TRUMPF message will be 
 
 His partner player receives the `REQUEST_TRUMPF` message, this time with `data` set to true to indicate that he can not use `SCHIEBE` again and actually has to choose a trumpf.
 
-```
+```Javascript
 {
 	"type" : "REQUEST_TRUMPF",
 	"data" : true
@@ -231,7 +231,7 @@ His partner player receives the `REQUEST_TRUMPF` message, this time with `data` 
 
 When the trumpf is chosen, it is broadcasted to all players:
 
-```
+```Javascript
 {
 	"type" : "BROADCAST_TRUMPF",
 	"data" : {
@@ -246,7 +246,7 @@ When the trumpf is chosen, it is broadcasted to all players:
 
 The server asks each player for a card.
 
-```
+```Javascript
 {
 	"type" : "REQUEST_CARD",
 	"data" : []
@@ -255,7 +255,7 @@ The server asks each player for a card.
 
 The players respond with their card choice:
 
-```
+```Javascript
 {
 	"type" : "CHOOSE_CARD",
 	"data" : {
@@ -267,7 +267,7 @@ The players respond with their card choice:
 
 If for any reason, the card is invalid, the player will receive a REJECT_CARD followed by another REQUEST_CARD where he can try another CHOOSE_CARD.
 
-```
+```Javascript
 {
 	"type" : "REJECT_CARD",
 	"data" : {
@@ -279,7 +279,7 @@ If for any reason, the card is invalid, the player will receive a REJECT_CARD fo
 
 The played card is then broadcasted to all players:
 
-```
+```Javascript
 {
 	"type" : "PLAYED_CARDS",
 	"data" : [{
@@ -292,7 +292,7 @@ The played card is then broadcasted to all players:
 
 The subsequent card requests from the server to the players contain the cards that are already on the table.
 
-```
+```Javascript
 {
 	"type" : "REQUEST_CARD",
 	"data" : [{
@@ -305,7 +305,7 @@ The subsequent card requests from the server to the players contain the cards th
 
 When all four players have played their card, the server sends out a broadcast announcing the trick.
 
-```
+```Javascript
 {
 	"type" : "BROADCAST_STICH",
 	"data" : {
@@ -341,7 +341,7 @@ When all four players have played their card, the server sends out a broadcast a
 
 When all 9 rounds are played, the server sends a broadcast to all players.
 
-```
+```Javascript
 {
 	"type" : "BROADCAST_GAME_FINISHED",
 	"data" : [{
@@ -359,7 +359,7 @@ When all 9 rounds are played, the server sends a broadcast to all players.
 
 When a team has reached 2500 points, the winner is announced to all players.
 
-```
+```Javascript
 {
 	"type" : "BROADCAST_WINNER_TEAM",
 	"data" : {
