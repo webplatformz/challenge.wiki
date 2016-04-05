@@ -2,6 +2,6 @@
 
 ## Preparation
 
-### MAC / Unix
+#### MAC / Unix
 
-### Windows
+#### Windows
