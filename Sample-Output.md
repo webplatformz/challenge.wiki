@@ -94,7 +94,8 @@ After joining a session all connected clients will receive a `SESSION_JOINED`.
             "sessionName": "Session 1",
             "player" : {
                 "name": "Player 1",
-                "id": 1
+                "id": "1",
+                "seatId": 0
             },
             "playersInSession": [
                 {
