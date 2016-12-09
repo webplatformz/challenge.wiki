@@ -94,17 +94,19 @@ After joining a session all connected clients will receive a `SESSION_JOINED`.
             "sessionName": "Session 1",
             "player" : {
                 "name": "Player 1",
-                "id": "1",
-                "seatId": 0
+                "id": "uid-1",
+                "seatId": 3
             },
             "playersInSession": [
                 {
                     "name": "Player 0",
-                    "id": 0
+                    "id": "uid-0",
+                    "seatId": 0
                 },
                 {
                     "name": "Player 1",
-                    "id": 1
+                    "id": "uid-1",
+                    "seatId": 3
                 },
             ]
 	}
@@ -126,10 +128,12 @@ The first thing the server broadcasts when starting a game is the array of teams
                 "players": [
                     {
                         "name": "Player 1",
-                        "id": 0
+                        "id": "uid-0",
+                        "seatId": 0
                     }, {
                         "name": "Player 3",
-                        "id": 2
+                        "id": "uid-2",
+                        "seatId": 2
                     }
                 ]
             }, {
@@ -137,10 +141,12 @@ The first thing the server broadcasts when starting a game is the array of teams
                 "players": [
                     {
                         "name": "Player 2",
-                        "id": 1
+                        "id": "uid-1",
+                        "seatId": 1
                     }, {
                         "name": "Player 4",
-                        "id": 3
+                        "id": "uid-3",
+                        "seatId": 3
                     }
                 ]
             }
