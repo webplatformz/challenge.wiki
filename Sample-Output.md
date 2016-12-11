@@ -85,30 +85,36 @@ For tournaments use:
 
 If a new session is created the optional field `sessionType` can either be `SINGLE_GAME` or `TOURNAMENT`. If omitted it defaults to `SINGLE_GAME`.
 
-After joining a session all connected clients will receive a `SESSION_JOINED`.
+After joining a session all connected clients will receive a `BROADCAST_SESSION_JOINED`.
 
 ```Javascript
 {
-	"type" : "SESSION_JOINED",
+	"type" : "BROADCAST_SESSION_JOINED",
 	"data" : {
-            "sessionName": "Session 1",
-            "player" : {
-                "name": "Player 1",
-                "id": "uid-1",
-                "seatId": 3
-            },
-            "playersInSession": [
-                {
-                    "name": "Player 0",
-                    "id": "uid-0",
-                    "seatId": 0
-                },
-                {
-                    "name": "Player 1",
-                    "id": "uid-1",
-                    "seatId": 3
-                },
-            ]
+		"sessionName" : "The IT Crowd",
+		"player" : {
+			"id" : "0cd50a12-09cd-7214-4733-b37e5c216e62",
+			"seatId" : 3,
+			"name" : "Moss"
+		},
+		"playersInSession" : [{
+				"id" : "4060e397-c95f-e172-9e6f-0389cfdf9d15",
+				"seatId" : 0,
+				"name" : "Jen"
+			}, {
+				"id" : "dccfec39-404f-ea71-3bce-f57a84484f7d",
+				"seatId" : 1,
+				"name" : "Roy"
+			}, {
+				"id" : "a9d1f5a3-d3fc-cb45-2fe1-b6bd0d4d3690",
+				"seatId" : 2,
+				"name" : "Douglas"
+			}, {
+				"id" : "0cd50a12-09cd-7214-4733-b37e5c216e62",
+				"seatId" : 3,
+				"name" : "Moss"
+			}
+		]
 	}
 }
 ```
