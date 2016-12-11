@@ -319,28 +319,29 @@ When all four players have played their card, the server sends out a broadcast a
 {
 	"type" : "BROADCAST_STICH",
 	"data" : {
-		"name" : "Client 2",
-		"id" : 1,
+		"name" : "Jen",
+		"id" : "4060e397-c95f-e172-9e6f-0389cfdf9d15",
+		"seatId" : 0,
 		"playedCards" : [{
-				"number" : 13,
-				"color" : "SPADES"
-			}, {
-				"number" : 9,
-				"color" : "SPADES"
+				"number" : 14,
+				"color" : "DIAMONDS"
 			}, {
 				"number" : 12,
-				"color" : "SPADES"
+				"color" : "DIAMONDS"
 			}, {
-				"number" : 6,
-				"color" : "SPADES"
+				"number" : 10,
+				"color" : "DIAMONDS"
+			}, {
+				"number" : 8,
+				"color" : "DIAMONDS"
 			}
 		],
 		"teams" : [{
-				"name" : "Team 2",
-				"points" : 42,
-				"currentRoundPoints" : 42
+				"name" : "Team 1 Jen Douglas",
+				"points" : 48,
+				"currentRoundPoints" : 48
 			}, {
-				"name" : "Team 1",
+				"name" : "Team 2 Roy Moss",
 				"points" : 0,
 				"currentRoundPoints" : 0
 			}
