@@ -128,35 +128,32 @@ The first thing the server broadcasts when starting a game is the array of teams
 ```Javascript
 {
 	"type" : "BROADCAST_TEAMS",
-	"data" : [
-            {
-                "name": "Team 1",
-                "players": [
-                    {
-                        "name": "Player 1",
-                        "id": "uid-0",
-                        "seatId": 0
-                    }, {
-                        "name": "Player 3",
-                        "id": "uid-2",
-                        "seatId": 2
-                    }
-                ]
-            }, {
-                "name": "Team 2",
-                "players": [
-                    {
-                        "name": "Player 2",
-                        "id": "uid-1",
-                        "seatId": 1
-                    }, {
-                        "name": "Player 4",
-                        "id": "uid-3",
-                        "seatId": 3
-                    }
-                ]
-            }
-        ]
+	"data" : [{
+			"name" : "Team 1 Jen Douglas",
+			"players" : [{
+					"name" : "Jen",
+					"id" : "4060e397-c95f-e172-9e6f-0389cfdf9d15",
+					"seatId" : 0
+				}, {
+					"name" : "Douglas",
+					"id" : "a9d1f5a3-d3fc-cb45-2fe1-b6bd0d4d3690",
+					"seatId" : 2
+				}
+			]
+		}, {
+			"name" : "Team 2 Roy Moss",
+			"players" : [{
+					"name" : "Roy",
+					"id" : "dccfec39-404f-ea71-3bce-f57a84484f7d",
+					"seatId" : 1
+				}, {
+					"name" : "Moss",
+					"id" : "0cd50a12-09cd-7214-4733-b37e5c216e62",
+					"seatId" : 3
+				}
+			]
+		}
+	]
 }
 ```
 
