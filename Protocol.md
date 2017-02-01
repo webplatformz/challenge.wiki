@@ -26,3 +26,4 @@ To see the message content please refer to https://github.com/webplatformz/chall
 * BROADCAST_GAME_FINISHED
 * then more games are played until one team has 2500 points
 * BROADCAST_WINNER_TEAM
+* BROADCAST_TOURNAMENT_RANKING_TABLE
