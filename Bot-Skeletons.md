@@ -3,4 +3,4 @@ Don't worry about setting up the basic infrastructure, start writing the brain o
 * JavaScript: https://github.com/webplatformz/challenge-client-js
 * Java: https://github.com/webplatformz/challenge-client-java
 * C#: https://github.com/adiherzog/JassBotSkeleton-CSharp
-* Python https://github.com/jakeret/elbotto
+* Python: https://github.com/jakeret/elbotto
